@@ -4,8 +4,6 @@ A custom [Home Assistant](https://www.home-assistant.io/) integration for **Dobi
 
 It connects straight to the Dobiss controller over your local network, so you don't need MQTT, Docker or an external bridge. Modules and outputs are found automatically, and every output shows up in Home Assistant as a light.
 
-> This integration is a Python port of [DobissConnector](https://github.com/VandenboschVincent/DobissConnector) by [@VandenboschVincent](https://github.com/VandenboschVincent). The original is a .NET bridge between Dobiss and MQTT. Thanks to him for working out the protocol.
-
 ---
 
 ## ✨ Features
@@ -39,28 +37,16 @@ It connects straight to the Dobiss controller over your local network, so you do
 
 ## 📦 Installation
 
-### HACS (recommended)
+### Marketplace
 
-1. Open **HACS** in Home Assistant.
-2. Click the **⋮** menu (top right) → **Custom repositories**.
-3. Add `https://github.com/YOUR_USERNAME/YOUR_REPO` with category **Integration**.
-4. Search for **Dobiss** and click **Download**.
+1. Open **Marketplace** in Home Assistant (Settings/Marketplace).
+2. Click the **Add from link** menu (top right).
+3. Add `https://github.com/VandenboschVincent/HomeAssistantDobissConnector` with category **Integration**.
+4. Search for **dobiss_ambiancepro_evolutionpro** and click **Install**.
 5. **Restart** Home Assistant.
+6. Set up: Fill in the ip of the dobiss module, (default port should be 10001)
 
 ---
-
-## ⚙️ Configuration
-
-1. Go to **Settings → Devices & Services**.
-2. Click **+ Add Integration** and search for **Dobiss**.
-3. Enter:
-
-   | Field | Description | Default |
-   | --- | --- | --- |
-   | **Host** | IP address of your Dobiss controller | — |
-   | **Port** | TCP port of the controller | `10001` |
-
-4. Click **Submit**. The integration connects to the controller, finds your modules and creates the entities.
 
 ### Options
 
