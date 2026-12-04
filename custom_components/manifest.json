@@ -1,6 +1,6 @@
 {
-  "domain": "dobiss",
-  "name": "Dobiss",
+  "domain": "HomeAssistantDobissConnector",
+  "name": "HomeAssistantDobissConnector",
   "codeowners": [],
   "config_flow": true,
   "documentation": "https://github.com/VandenboschVincent/HomeAssistantDobissConnector",
