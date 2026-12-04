@@ -1,6 +1,6 @@
 {
-  "domain": "dobiss_connector",
-  "name": "HomeAssistantDobissConnector",
+  "domain": "dobiss_ambiancepro_evolutionpro",
+  "name": "DobissConnector",
   "codeowners": [],
   "config_flow": true,
   "documentation": "https://github.com/VandenboschVincent/HomeAssistantDobissConnector",
