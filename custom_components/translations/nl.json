@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connecteer to Dobiss",
+        "description": "AmbiancePRO / EvolutionPRO controller",
+        "data": { "host": "Host", "port": "Port" }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kan niet naar de dobiss module connecteren.",
+      "no_modules": "Connectie is gelukt maar geen modules gevonden."
+    },
+    "abort": { "already_configured": "De controller is al geconfigureerd." }
+  },
+  "options": {
+    "step": {
+      "init": { "data": { "scan_interval": "Polling interval (seconden)" } }
+    }
+  }
+}
