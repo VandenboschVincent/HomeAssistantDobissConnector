@@ -1,1 +1,1 @@
-{ "name": "HomeAssistantDobissConnector", "render_readme": true, "homeassistant": "2024.12.0" }
+{ "name": "dobiss_connector", "render_readme": true, "homeassistant": "2024.12.0" }

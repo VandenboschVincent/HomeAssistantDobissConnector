@@ -1,5 +1,5 @@
 {
-  "domain": "HomeAssistantDobissConnector",
+  "domain": "dobiss_connector",
   "name": "HomeAssistantDobissConnector",
   "codeowners": [],
   "config_flow": true,
