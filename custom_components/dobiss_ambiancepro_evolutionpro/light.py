@@ -41,7 +41,7 @@ class DobissLight(CoordinatorEntity[DobissCoordinator], LightEntity):
         self._attr_supported_color_modes = {self._attr_color_mode}
         self._attr_device_info = DeviceInfo(
             identifiers={(DOMAIN, f"{uid_base}_module_{output.module}")},
-            name=f"Dobiss module {output.module} ({output.module_type.name.lower()})",
+            name=output.module_type.name.lower(),
             manufacturer="Dobiss",
             model=output.module_type.name,
         )
