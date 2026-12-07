@@ -23,7 +23,7 @@ async def async_setup_entry(
 
 
 class DobissLight(CoordinatorEntity[DobissCoordinator], LightEntity):
-    _attr_has_entity_name = True
+    _attr_has_entity_name = False   # was True
 
     def __init__(self, coordinator: DobissCoordinator, output: DobissOutput) -> None:
         super().__init__(coordinator)
@@ -41,7 +41,7 @@ class DobissLight(CoordinatorEntity[DobissCoordinator], LightEntity):
         self._attr_supported_color_modes = {self._attr_color_mode}
         self._attr_device_info = DeviceInfo(
             identifiers={(DOMAIN, f"{uid_base}_module_{output.module}")},
-            name=output.module_type.name.lower(),
+            name=f"Dobiss module {output.module} ({output.module_type.name.lower()})",
             manufacturer="Dobiss",
             model=output.module_type.name,
         )
